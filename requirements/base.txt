@@ -6,28 +6,28 @@
 #
 amqp==5.4.2
     # via kombu
-asgiref==3.13.0
+asgiref==3.14.0
     # via django
 asn1crypto==1.5.1
     # via snowflake-connector-python
-awscli==1.46.2
+awscli==1.46.3
     # via -r requirements/reporting.in
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via paramiko
 billiard==4.3.2
     # via celery
-boto3==1.43.124
+boto3==1.45.1
     # via
     #   -r requirements/reporting.in
     #   snowflake-connector-python
-botocore==1.43.124
+botocore==1.45.1
     # via
     #   boto3
     #   s3transfer
     #   snowflake-connector-python
 celery==5.3.6
     # via -r requirements/reporting.in
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   py2neo
     #   requests
@@ -36,11 +36,11 @@ cffi==2.1.1
     # via
     #   cryptography
     #   pynacl
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   requests
     #   snowflake-connector-python
-click==8.5.0
+click==8.5.1
     # via
     #   celery
     #   click-didyoumean
@@ -55,7 +55,7 @@ click-repl==0.4.1
     # via celery
 colorama==0.4.6
     # via awscli
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   -r requirements/reporting.in
     #   django-fernet-fields-v2
@@ -108,30 +108,30 @@ docutils==0.19
     # via awscli
 drf-jwt==1.19.2
     # via edx-drf-extensions
-edx-django-utils==8.1.0
+edx-django-utils==8.2.1
     # via
     #   -r requirements/base.in
     #   edx-drf-extensions
     #   edx-rest-api-client
-edx-drf-extensions==10.10.0
+edx-drf-extensions==10.11.0
     # via
     #   -r requirements/base.in
     #   edx-rbac
-edx-opaque-keys==4.0.1
+edx-opaque-keys==5.0.1
     # via
     #   -r requirements/base.in
     #   edx-drf-extensions
-edx-rbac==3.0.0
+edx-rbac==3.1.0
     # via -r requirements/base.in
-edx-rest-api-client==7.1.0
+edx-rest-api-client==7.1.2
     # via -r requirements/base.in
 factory-boy==3.3.3
     # via -r requirements/base.in
-faker==40.44.0
+faker==40.69.0
     # via factory-boy
-filelock==4.2.9
+filelock==4.6.1
     # via snowflake-connector-python
-idna==3.20
+idna==3.22
     # via
     #   requests
     #   snowflake-connector-python
@@ -152,7 +152,7 @@ mysql-connector-python==9.5.0
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/base.in
-packaging==26.3
+packaging==26.4
     # via
     #   py2neo
     #   snowflake-connector-python
@@ -164,7 +164,7 @@ pgpy==0.6.0
     # via -r requirements/reporting.in
 pillow==13.0.0
     # via pansi
-platformdirs==4.14.5
+platformdirs==4.15.1
     # via snowflake-connector-python
 prompt-toolkit==3.0.53
     # via click-repl
@@ -188,13 +188,13 @@ pyjwt[crypto]==2.15.1
     #   snowflake-connector-python
 pyminizip==0.2.6
     # via -r requirements/reporting.in
-pymongo==4.19.0
+pymongo==4.20.3
     # via edx-opaque-keys
 pynacl==1.6.2
     # via
     #   edx-django-utils
     #   paramiko
-pyopenssl==26.4.0
+pyopenssl==26.5.1
     # via snowflake-connector-python
 python-dateutil==2.9.0.post0
     # via
@@ -206,7 +206,7 @@ pytz==2026.6
     # via
     #   interchange
     #   snowflake-connector-python
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via awscli
 requests==2.34.2
     # via
@@ -218,7 +218,7 @@ rsa==4.7.2
     # via awscli
 rules==3.5
     # via -r requirements/base.in
-s3transfer==0.19.3
+s3transfer==0.19.4
     # via boto3
 semantic-version==2.10.0
     # via edx-drf-extensions
@@ -238,11 +238,11 @@ sortedcontainers==2.4.0
     # via snowflake-connector-python
 sqlparse==0.6.1
     # via django
-stevedore==5.9.1
+stevedore==5.10.0
     # via
     #   edx-django-utils
     #   edx-opaque-keys
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via snowflake-connector-python
 typing-extensions==4.16.0
     # via
@@ -254,7 +254,7 @@ tzdata==2026.6
     # via celery
 unicodecsv==0.14.1
     # via -r requirements/reporting.in
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   awscli
     #   botocore
@@ -267,7 +267,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wcwidth==0.9.4
+wcwidth==0.9.6
     # via prompt-toolkit
 
 # The following packages are considered to be unsafe in a requirements file:

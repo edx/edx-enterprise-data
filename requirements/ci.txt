@@ -4,41 +4,41 @@
 #
 #    make upgrade
 #
-cachetools==7.2.8
+cachetools==8.0.5
     # via tox
 colorama==0.4.6
     # via tox
-coverage==7.17.2
+coverage==7.18.0
     # via -r requirements/ci.in
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
-filelock==4.2.9
+filelock==4.6.1
     # via
     #   python-discovery
     #   tox
     #   virtualenv
-packaging==26.3
+packaging==26.4
     # via
     #   pyproject-api
     #   tox
     #   virtualenv
-platformdirs==4.14.5
+platformdirs==4.15.1
     # via
     #   tox
     #   virtualenv
 pluggy==1.7.0
     # via tox
-pyproject-api==1.12.4
+pyproject-api==1.14.1
     # via tox
-python-discovery==1.9.4
+python-discovery==1.9.14
     # via
     #   tox
     #   virtualenv
 tomli-w==1.2.0
     # via tox
-tox==4.67.11
+tox==4.69.1
     # via -r requirements/ci.in
 typing-extensions==4.16.0
     # via tox
-virtualenv==21.15.5
+virtualenv==21.18.1
     # via tox
